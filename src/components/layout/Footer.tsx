@@ -4,10 +4,14 @@ import EventZoneLogo from "@/components/common/EventZoneLogo";
 
 export default function Footer() {
   return (
-    <footer className="bg-secondary/20 pt-24 pb-12 px-6">
-      <div className="max-w-7xl mx-auto">
-        <div className="bg-foreground text-background p-12 md:p-20 rounded-[4rem] relative overflow-hidden mb-12">
-          <div className="absolute top-0 right-0 w-96 h-96 bg-primary/20 blur-[100px] -translate-y-1/2 translate-x-1/2" />
+    <footer className="bg-[#050505] pt-32 pb-12 px-6 overflow-hidden relative">
+      {/* Footer Ambient Glow */}
+      <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-full h-[500px] bg-primary/10 blur-[150px] pointer-events-none" />
+      
+      <div className="max-w-7xl mx-auto relative z-10">
+        <div className="bg-gradient-to-br from-zinc-900 to-black text-background p-12 md:p-20 rounded-[4rem] relative overflow-hidden mb-12 border border-white/5">
+          <div className="absolute top-0 right-0 w-96 h-96 bg-primary/30 blur-[100px] -translate-y-1/2 translate-x-1/2 animate-pulse" />
+          <div className="absolute bottom-0 left-0 w-64 h-64 bg-blue-500/20 blur-[80px] translate-y-1/2 -translate-x-1/2" />
 
           <div className="relative z-10 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
             <div className="space-y-6">

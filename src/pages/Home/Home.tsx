@@ -11,10 +11,11 @@ export default function Home() {
     <div className="min-h-screen bg-background font-sans selection:bg-primary/20">
       <Navbar />
       
-      {/* Hero Section */}
+      {/* Hero Section with Vibrant Vibe */}
       <section className="relative pt-32 pb-20 px-6 overflow-hidden">
-        <div className="absolute top-0 right-0 w-[600px] h-[600px] bg-primary/10 blur-[120px] rounded-full -translate-y-1/2 translate-x-1/4" />
-        <div className="absolute bottom-0 left-0 w-[400px] h-[400px] bg-blue-500/10 blur-[100px] rounded-full translate-y-1/2 -translate-x-1/4" />
+        <div className="absolute top-0 right-0 w-[800px] h-[800px] bg-gradient-to-br from-primary/20 via-blue-500/10 to-transparent blur-[150px] rounded-full -translate-y-1/2 translate-x-1/3 animate-pulse pointer-events-none" />
+        <div className="absolute top-0 left-0 w-[600px] h-[600px] bg-gradient-to-tr from-cyan-400/10 via-purple-500/5 to-transparent blur-[120px] rounded-full -translate-y-1/4 -translate-x-1/4 pointer-events-none" />
+        <div className="absolute top-20 left-1/2 w-[1000px] h-[300px] bg-primary/5 blur-[100px] -translate-x-1/2 -rotate-12 pointer-events-none" />
 
         <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
           <div className="space-y-8 relative z-10">
