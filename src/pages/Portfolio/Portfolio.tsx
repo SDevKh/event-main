@@ -46,7 +46,7 @@ export default function Portfolio() {
   return (
     <div className="min-h-screen bg-background">
       <Navbar />
-      
+
       {/* Header */}
       <section className="pt-40 pb-20 px-6 border-b border-border">
         <div className="max-w-7xl mx-auto space-y-8">
@@ -70,15 +70,20 @@ export default function Portfolio() {
           {projects.map((project, i) => (
             <div key={i} className="group flex flex-col h-full">
               <div className="aspect-[3/4] overflow-hidden mb-8 relative">
-                <img 
-                  src={project.image} 
-                  alt={project.title} 
+                <img
+                  src={project.image}
+                  alt={project.title}
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-1000 grayscale hover:grayscale-0"
                 />
                 <div className="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-center justify-center">
-                   <button className="bg-white/90 backdrop-blur-sm p-4 rounded-full text-black hover:bg-white transition-all transform translate-y-10 group-hover:translate-y-0 duration-500">
-                      <ExternalLink size={24} />
-                   </button>
+                  <a
+                    href={`https://wa.me/917426809415?text=Hello%20Event%20Zone,%20I'm%20interested%20in%20learning%20more%20about%20the%20${encodeURIComponent(project.title)}%20project.`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="bg-white/90 backdrop-blur-sm p-4 rounded-full text-black hover:bg-white transition-all transform translate-y-10 group-hover:translate-y-0 duration-500"
+                  >
+                    <ExternalLink size={24} />
+                  </a>
                 </div>
               </div>
               <div className="space-y-4 flex-grow">
@@ -98,26 +103,26 @@ export default function Portfolio() {
 
       {/* Masonry-like CTA */}
       <section className="py-32 bg-secondary/20 border-y border-border">
-         <div className="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-20 items-center">
-            <div className="order-2 md:order-1">
-               <div className="grid grid-cols-2 gap-4">
-                  <img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?auto=format&fit=crop&q=80&w=500" alt="Gallery" className="aspect-square object-cover" />
-                  <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&q=80&w=500" alt="Gallery" className="aspect-square object-cover mt-8" />
-               </div>
+        <div className="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-20 items-center">
+          <div className="order-2 md:order-1">
+            <div className="grid grid-cols-2 gap-4">
+              <img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?auto=format&fit=crop&q=80&w=500" alt="Gallery" className="aspect-square object-cover" />
+              <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&q=80&w=500" alt="Gallery" className="aspect-square object-cover mt-8" />
             </div>
-            <div className="space-y-8 order-1 md:order-2">
-               <h2 className="text-4xl md:text-6xl font-serif font-bold leading-tight">
-                  Your Vision, <br />
-                  Our <span className="italic font-normal">Execution</span>
-               </h2>
-               <p className="text-muted-foreground text-lg leading-relaxed">
-                  Every project in our portfolio started with a conversation. We pride ourselves on listening, understanding, and then exceeding every expectation.
-               </p>
-               <button className="text-xs font-bold uppercase tracking-widest border-b-2 border-primary pb-2 hover:opacity-70 transition-opacity">
-                  Start Your Project
-               </button>
-            </div>
-         </div>
+          </div>
+          <div className="space-y-8 order-1 md:order-2">
+            <h2 className="text-4xl md:text-6xl font-serif font-bold leading-tight">
+              Your Vision, <br />
+              Our <span className="italic font-normal">Execution</span>
+            </h2>
+            <p className="text-muted-foreground text-lg leading-relaxed">
+              Every project in our portfolio started with a conversation. We pride ourselves on listening, understanding, and then exceeding every expectation.
+            </p>
+            <button className="text-xs font-bold uppercase tracking-widest border-b-2 border-primary pb-2 hover:opacity-70 transition-opacity">
+              Start Your Project
+            </button>
+          </div>
+        </div>
       </section>
 
       <Footer />

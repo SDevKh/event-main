@@ -10,13 +10,13 @@ export default function Home() {
   return (
     <div className="min-h-screen bg-background font-sans selection:bg-primary/20">
       <Navbar />
-      
+
       {/* Hero Section with Vibrant Vibe & Texture */}
       <section className="relative pt-32 pb-20 px-6 overflow-hidden">
         {/* Grain Texture Overlay */}
-        <div className="absolute inset-0 opacity-[0.03] pointer-events-none mix-blend-overlay" 
-             style={{ backgroundImage: `url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E")` }} />
-        
+        <div className="absolute inset-0 opacity-[0.03] pointer-events-none mix-blend-overlay"
+          style={{ backgroundImage: `url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E")` }} />
+
         <div className="absolute top-0 right-0 w-[800px] h-[800px] bg-gradient-to-br from-primary/30 via-blue-600/20 to-transparent blur-[150px] rounded-full -translate-y-1/2 translate-x-1/3 animate-pulse pointer-events-none" />
         <div className="absolute top-0 left-0 w-[600px] h-[600px] bg-gradient-to-tr from-cyan-400/20 via-purple-600/10 to-transparent blur-[120px] rounded-full -translate-y-1/4 -translate-x-1/4 pointer-events-none" />
         <div className="absolute top-20 left-1/2 w-[1000px] h-[300px] bg-primary/10 blur-[100px] -translate-x-1/2 -rotate-12 pointer-events-none" />
@@ -35,20 +35,30 @@ export default function Home() {
               From luxurious weddings to high-impact corporate galas, EVENT ZONE orchestrates every detail with precision and elegance.
             </p>
             <div className="flex flex-wrap items-center gap-4 pt-4">
-              <button className="bg-primary text-primary-foreground px-8 py-4 rounded-full font-bold shadow-lg shadow-primary/20 hover:scale-105 transition-transform flex items-center gap-2">
+              <a
+                href="https://wa.me/917426809415?text=Hello%20Event%20Zone,%20I'm%20interested%20in%20planning%20an%20event."
+                target="_blank"
+                rel="noopener noreferrer"
+                className="bg-primary text-primary-foreground px-8 py-4 rounded-full font-bold shadow-lg shadow-primary/20 hover:scale-105 transition-transform flex items-center gap-2"
+              >
                 Plan Your Event <ArrowRight size={18} />
-              </button>
-              <button className="bg-background border border-border px-8 py-4 rounded-full font-bold hover:bg-secondary/50 transition-colors flex items-center gap-2">
+              </a>
+              <a
+                href="https://wa.me/917426809415?text=Hello%20Event%20Zone,%20I'd%20like%20to%20enquire%20about%20your%20services."
+                target="_blank"
+                rel="noopener noreferrer"
+                className="bg-background border border-border px-8 py-4 rounded-full font-bold hover:bg-secondary/50 transition-colors flex items-center gap-2"
+              >
                 <Search size={18} /> Our Services
-              </button>
+              </a>
             </div>
           </div>
 
           <div className="relative">
             <div className="relative z-10 animate-float rounded-[4rem] overflow-hidden border border-white/20 shadow-2xl">
-              <img 
-                src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&q=80&w=1200" 
-                alt="Luxury Wedding Setup" 
+              <img
+                src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&q=80&w=1200"
+                alt="Luxury Wedding Setup"
                 className="w-full h-full object-cover"
               />
             </div>
@@ -68,61 +78,61 @@ export default function Home() {
           <div className="grid grid-cols-1 md:grid-cols-12 gap-8">
             {/* Event Service Card */}
             <div className="md:col-span-4 bg-white dark:bg-card border border-border p-10 rounded-[3rem] space-y-8 shadow-xl shadow-foreground/5 hover:-translate-y-2 transition-transform duration-500">
-               <div className="w-12 h-12 bg-primary/10 rounded-2xl flex items-center justify-center text-primary">
-                  <Camera size={24} />
-               </div>
-               <h3 className="text-3xl font-bold leading-tight tracking-tight">
-                  Bespoke Event <br /> Design
-               </h3>
-               <p className="text-muted-foreground leading-relaxed">
-                  We specialize in high-end event aesthetics, from floral orchestration to custom spatial lighting that defines the mood of your celebration.
-               </p>
-               <button className="text-primary font-bold flex items-center gap-2 group">
-                  See Portfolio <ArrowRight size={18} className="group-hover:translate-x-2 transition-transform" />
-               </button>
+              <div className="w-12 h-12 bg-primary/10 rounded-2xl flex items-center justify-center text-primary">
+                <Camera size={24} />
+              </div>
+              <h3 className="text-3xl font-bold leading-tight tracking-tight">
+                Bespoke Event <br /> Design
+              </h3>
+              <p className="text-muted-foreground leading-relaxed">
+                We specialize in high-end event aesthetics, from floral orchestration to custom spatial lighting that defines the mood of your celebration.
+              </p>
+              <button className="text-primary font-bold flex items-center gap-2 group">
+                See Portfolio <ArrowRight size={18} className="group-hover:translate-x-2 transition-transform" />
+              </button>
             </div>
 
             {/* Event Image Card - Replaced Person Info */}
             <div className="md:col-span-5 relative group overflow-hidden rounded-[3rem]">
-               <img 
-                 src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&q=80&w=1000" 
-                 alt="Grand Ballroom Event" 
-                 className="w-full h-full object-cover group-hover:scale-105 transition-all duration-700"
-               />
-               <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent" />
-               <div className="absolute bottom-8 left-8 right-8 text-white p-8 bg-white/10 backdrop-blur-md border border-white/20 rounded-3xl">
-                  <p className="text-sm font-bold uppercase tracking-widest opacity-70 mb-2">Corporate Galas</p>
-                  <p className="text-2xl font-bold">Unmatched Sophistication</p>
-               </div>
+              <img
+                src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&q=80&w=1000"
+                alt="Grand Ballroom Event"
+                className="w-full h-full object-cover group-hover:scale-105 transition-all duration-700"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent" />
+              <div className="absolute bottom-8 left-8 right-8 text-white p-8 bg-white/10 backdrop-blur-md border border-white/20 rounded-3xl">
+                <p className="text-sm font-bold uppercase tracking-widest opacity-70 mb-2">Corporate Galas</p>
+                <p className="text-2xl font-bold">Unmatched Sophistication</p>
+              </div>
             </div>
 
             {/* Wedding Card */}
             <div className="md:col-span-3 bg-primary text-primary-foreground p-10 rounded-[3rem] flex flex-col justify-between shadow-2xl shadow-primary/20 overflow-hidden relative group">
-               <div className="relative z-10 space-y-4">
-                  <p className="text-xs uppercase tracking-[0.3em] font-bold opacity-60">Signature Weddings</p>
-                  <p className="text-5xl font-bold tracking-tighter leading-none">Luxury <br/> Weddings</p>
-               </div>
-               <div className="relative z-10 mt-12">
-                  <p className="text-sm font-medium opacity-80 mb-6">Turning your dream day into a timeless reality with meticulous planning.</p>
-                  <div className="flex -space-x-3">
-                     {[1,2,3,4].map(i => (
-                        <div key={i} className="w-10 h-10 rounded-full border-2 border-primary bg-secondary/50 overflow-hidden">
-                           <img src={`https://i.pravatar.cc/100?u=${i}`} alt="Client" />
-                        </div>
-                     ))}
-                  </div>
-               </div>
-               {/* Background Glow */}
-               <div className="absolute -bottom-20 -right-20 w-64 h-64 bg-white/10 blur-3xl rounded-full group-hover:scale-150 transition-transform duration-1000" />
+              <div className="relative z-10 space-y-4">
+                <p className="text-xs uppercase tracking-[0.3em] font-bold opacity-60">Signature Weddings</p>
+                <p className="text-5xl font-bold tracking-tighter leading-none">Luxury <br /> Weddings</p>
+              </div>
+              <div className="relative z-10 mt-12">
+                <p className="text-sm font-medium opacity-80 mb-6">Turning your dream day into a timeless reality with meticulous planning.</p>
+                <div className="flex -space-x-3">
+                  {[1, 2, 3, 4].map(i => (
+                    <div key={i} className="w-10 h-10 rounded-full border-2 border-primary bg-secondary/50 overflow-hidden">
+                      <img src={`https://i.pravatar.cc/100?u=${i}`} alt="Client" />
+                    </div>
+                  ))}
+                </div>
+              </div>
+              {/* Background Glow */}
+              <div className="absolute -bottom-20 -right-20 w-64 h-64 bg-white/10 blur-3xl rounded-full group-hover:scale-150 transition-transform duration-1000" />
             </div>
           </div>
 
           {/* More Event Info Section */}
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             <div className="relative h-[400px] rounded-[3rem] overflow-hidden">
-              <img 
-                src="https://images.unsplash.com/photo-1544078751-58fee2d8a03b?auto=format&fit=crop&q=80&w=1000" 
-                alt="Outdoor Wedding" 
+              <img
+                src="https://images.unsplash.com/photo-1544078751-58fee2d8a03b?auto=format&fit=crop&q=80&w=1000"
+                alt="Outdoor Wedding"
                 className="w-full h-full object-cover"
               />
               <div className="absolute inset-0 bg-black/40 flex items-end p-12">
@@ -150,9 +160,14 @@ export default function Home() {
                   </li>
                 ))}
               </ul>
-              <button className="bg-foreground text-background self-start px-10 py-4 rounded-full font-bold hover:opacity-90 transition-all">
+              <a
+                href="https://wa.me/917426809415?text=Hello%20Event%20Zone,%20I'd%20like%20to%20enquire%20about%20your%20services."
+                target="_blank"
+                rel="noopener noreferrer"
+                className="bg-foreground text-background self-start px-10 py-4 rounded-full font-bold hover:opacity-90 transition-all inline-block"
+              >
                 Enquire Now
-              </button>
+              </a>
             </div>
           </div>
         </div>
@@ -175,9 +190,14 @@ export default function Home() {
           <p className="text-muted-foreground text-xl mb-12 max-w-xl mx-auto leading-relaxed">
             Let's discuss how we can bring your next exceptional vision to life with EVENT ZONE.
           </p>
-          <button className="bg-primary text-primary-foreground px-16 py-6 rounded-full text-sm font-bold uppercase tracking-widest hover:scale-105 transition-all shadow-2xl shadow-primary/30">
+          <a
+            href="https://wa.me/917426809415?text=Hello%20Event%20Zone,%20I'd%20like%20to%20request%20a%20consultation."
+            target="_blank"
+            rel="noopener noreferrer"
+            className="bg-primary text-primary-foreground px-16 py-6 rounded-full text-sm font-bold uppercase tracking-widest hover:scale-105 transition-all shadow-2xl shadow-primary/30 inline-block"
+          >
             Request a Consultation
-          </button>
+          </a>
         </div>
       </section>
 

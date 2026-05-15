@@ -48,7 +48,18 @@ export default function Contact() {
                            </div>
                            <div>
                               <p className="text-[10px] font-bold uppercase tracking-widest text-primary/60 mb-1">Call Us</p>
-                              <p className="text-xl font-serif">+91 9358056516 / +91 7737229298</p>
+                              <div className="flex flex-col gap-1">
+                                 <a href="tel:+919358056516" className="text-xl font-serif hover:text-primary transition-colors">+91 9358056516</a>
+                                 <a href="tel:+917737229298" className="text-xl font-serif hover:text-primary transition-colors">+91 7737229298</a>
+                                 <a
+                                    href="https://wa.me/917426809415"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="text-xs font-bold text-primary mt-1 flex items-center gap-1 hover:underline"
+                                 >
+                                    Chat on WhatsApp
+                                 </a>
+                              </div>
                            </div>
                         </div>
                         <div className="flex items-start gap-6">
@@ -57,7 +68,7 @@ export default function Contact() {
                            </div>
                            <div>
                               <p className="text-[10px] font-bold uppercase tracking-widest text-primary/60 mb-1">Our Studio</p>
-                              <p className="text-xl font-serif">L.opp. Keshpura Govt. School, Keshpura, Jaipur, Rajasthan</p>
+                              <p className="text-xl font-serif">Opp. Keshpura Govt. School, Keshpura, Jaipur, Rajasthan</p>
                            </div>
                         </div>
                      </div>
@@ -77,11 +88,11 @@ export default function Contact() {
                      <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
                         <div className="space-y-2">
                            <label className="text-[10px] font-bold uppercase tracking-widest text-primary/60">Full Name</label>
-                           <input type="text" className="w-full bg-background border border-border px-6 py-4 focus:outline-none focus:border-primary transition-colors font-sans" placeholder="John Doe" />
+                           <input type="text" className="w-full bg-background border border-border px-6 py-4 focus:outline-none focus:border-primary transition-colors font-sans" placeholder="Harshit Sharma" />
                         </div>
                         <div className="space-y-2">
                            <label className="text-[10px] font-bold uppercase tracking-widest text-primary/60">Email Address</label>
-                           <input type="email" className="w-full bg-background border border-border px-6 py-4 focus:outline-none focus:border-primary transition-colors font-sans" placeholder="john@example.com" />
+                           <input type="email" className="w-full bg-background border border-border px-6 py-4 focus:outline-none focus:border-primary transition-colors font-sans" placeholder="example@" />
                         </div>
                      </div>
                      <div className="space-y-2">

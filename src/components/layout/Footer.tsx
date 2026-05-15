@@ -7,7 +7,7 @@ export default function Footer() {
     <footer className="bg-[#050505] pt-32 pb-12 px-6 overflow-hidden relative">
       {/* Footer Ambient Glow */}
       <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-full h-[500px] bg-primary/10 blur-[150px] pointer-events-none" />
-      
+
       <div className="max-w-7xl mx-auto relative z-10">
         <div className="bg-gradient-to-br from-zinc-900 to-[#0a0a0a] text-white p-12 md:p-20 rounded-[4rem] relative overflow-hidden mb-12 border border-white/10 shadow-2xl">
           <div className="absolute top-0 right-0 w-96 h-96 bg-primary/40 blur-[100px] -translate-y-1/2 translate-x-1/2 animate-pulse" />
@@ -47,7 +47,7 @@ export default function Footer() {
               </div>
               <div className="space-y-2">
                 <h3 className="text-xs font-bold uppercase tracking-widest text-white/40">Location</h3>
-                <p className="text-lg font-bold text-white/90">L.opp. Keshpura Govt. School, Keshopura, Jaipur</p>
+                <p className="text-lg font-bold text-white/90">Opp. Keshpura Govt. School, Keshopura, Jaipur</p>
               </div>
             </div>
           </div>

@@ -5,7 +5,7 @@ const categories = [
   { name: "Wedding Management", image: "https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&q=80&w=800" },
   { name: "Conference Management", image: "https://images.unsplash.com/photo-1505373877841-8d25f7d46678?auto=format&fit=crop&q=80&w=800" },
   { name: "Product Launch", image: "https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&q=80&w=800" },
-  { name: "Award Ceremonies", image: "https://images.unsplash.com/photo-1475721027187-402ad2989a3b?auto=format&fit=crop&q=80&w=800" },
+   { name: "Award Ceremonies", image: "https://images.unsplash.com/photo-1561489413-985b06da5bee?auto=format&fit=crop&q=80&w=800" },
   { name: "Mice", image: "https://images.unsplash.com/photo-1515187029135-18ee286d815b?auto=format&fit=crop&q=80&w=800" },
   { name: "Virtual Event", image: "https://images.unsplash.com/photo-1588196749597-9ff075ee6b5b?auto=format&fit=crop&q=80&w=800" },
   { name: "Exhibition & Trade Fair", image: "https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&q=80&w=800" },
@@ -32,9 +32,9 @@ export default function CategoryGridSection() {
             >
               <div className="bg-white rounded-[2rem] overflow-hidden shadow-lg border border-border/50 group-hover:shadow-2xl group-hover:-translate-y-2 transition-all duration-500">
                 <div className="aspect-[4/3] overflow-hidden">
-                  <img 
-                    src={category.image} 
-                    alt={category.name} 
+                  <img
+                    src={category.image}
+                    alt={category.name}
                     className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
                   />
                 </div>
