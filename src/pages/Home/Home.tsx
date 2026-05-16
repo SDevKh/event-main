@@ -5,6 +5,7 @@ import { ArrowRight, Search, Plus, Calendar, Camera, MapPin, LayoutGrid } from "
 import InteractiveServiceList from "@/components/layout/InteractiveServiceList";
 import ArtisticGallerySection from "@/components/layout/ArtisticGallerySection";
 import CategoryGridSection from "@/components/layout/CategoryGridSection";
+import { Link } from "react-router-dom";
 
 export default function Home() {
   return (
@@ -87,9 +88,9 @@ export default function Home() {
               <p className="text-muted-foreground leading-relaxed">
                 We specialize in high-end event aesthetics, from floral orchestration to custom spatial lighting that defines the mood of your celebration.
               </p>
-              <button className="text-primary font-bold flex items-center gap-2 group">
+              <Link to="/Portfoliopage" className="text-primary font-bold flex items-center gap-2 group">
                 See Portfolio <ArrowRight size={18} className="group-hover:translate-x-2 transition-transform" />
-              </button>
+              </Link>
             </div>
 
             {/* Event Image Card - Replaced Person Info */}
